@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.65%",
     "uptimeYear": "99.68%",
-    "time": 1024,
-    "timeDay": 802,
-    "timeWeek": 899,
-    "timeMonth": 1039,
-    "timeYear": 1024,
+    "time": 1018,
+    "timeDay": 791,
+    "timeWeek": 882,
+    "timeMonth": 1032,
+    "timeYear": 1018,
     "dailyMinutesDown": {
       "2026-11-03": 59,
       "2026-11-04": 94
@@ -31,11 +31,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.73%",
     "uptimeYear": "99.75%",
-    "time": 1006,
-    "timeDay": 731,
-    "timeWeek": 1254,
-    "timeMonth": 1038,
-    "timeYear": 1006,
+    "time": 998,
+    "timeDay": 717,
+    "timeWeek": 1175,
+    "timeMonth": 1028,
+    "timeYear": 998,
     "dailyMinutesDown": {
       "2026-11-03": 42,
       "2026-11-04": 78
@@ -52,11 +52,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.20%",
     "uptimeYear": "99.27%",
-    "time": 136,
+    "time": 135,
     "timeDay": 112,
-    "timeWeek": 131,
-    "timeMonth": 136,
-    "timeYear": 136,
+    "timeWeek": 128,
+    "timeMonth": 135,
+    "timeYear": 135,
     "dailyMinutesDown": {
       "2026-11-01": 351
     }
@@ -72,11 +72,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.15%",
     "uptimeYear": "99.23%",
-    "time": 630,
-    "timeDay": 593,
-    "timeWeek": 602,
-    "timeMonth": 625,
-    "timeYear": 630,
+    "time": 626,
+    "timeDay": 530,
+    "timeWeek": 582,
+    "timeMonth": 621,
+    "timeYear": 626,
     "dailyMinutesDown": {
       "2026-11-03": 56,
       "2026-11-04": 16,
@@ -94,11 +94,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1012,
-    "timeDay": 1059,
-    "timeWeek": 953,
-    "timeMonth": 1028,
-    "timeYear": 1012,
+    "time": 1006,
+    "timeDay": 929,
+    "timeWeek": 931,
+    "timeMonth": 1021,
+    "timeYear": 1006,
     "dailyMinutesDown": {}
   },
   {
@@ -114,8 +114,8 @@
     "uptimeYear": "99.28%",
     "time": 136,
     "timeDay": 112,
-    "timeWeek": 132,
-    "timeMonth": 136,
+    "timeWeek": 129,
+    "timeMonth": 135,
     "timeYear": 136,
     "dailyMinutesDown": {
       "2026-11-01": 347
@@ -132,11 +132,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.22%",
     "uptimeYear": "99.29%",
-    "time": 136,
+    "time": 135,
     "timeDay": 112,
-    "timeWeek": 131,
+    "timeWeek": 128,
     "timeMonth": 135,
-    "timeYear": 136,
+    "timeYear": 135,
     "dailyMinutesDown": {
       "2026-11-01": 343
     }
@@ -152,11 +152,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.23%",
     "uptimeYear": "99.30%",
-    "time": 136,
+    "time": 135,
     "timeDay": 112,
-    "timeWeek": 131,
+    "timeWeek": 128,
     "timeMonth": 135,
-    "timeYear": 136,
+    "timeYear": 135,
     "dailyMinutesDown": {
       "2026-11-01": 339
     }
@@ -166,12 +166,12 @@
     "url": "smtp.alfa-system.pl",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp-25",
-    "status": "up",
-    "uptime": "90.86%",
-    "uptimeDay": "66.69%",
-    "uptimeWeek": "81.33%",
-    "uptimeMonth": "89.92%",
-    "uptimeYear": "90.86%",
+    "status": "down",
+    "uptime": "90.85%",
+    "uptimeDay": "66.10%",
+    "uptimeWeek": "81.24%",
+    "uptimeMonth": "89.90%",
+    "uptimeYear": "90.85%",
     "time": 136,
     "timeDay": 119,
     "timeWeek": 131,
@@ -199,7 +199,8 @@
       "2026-11-25": 210,
       "2026-11-26": 322,
       "2026-11-27": 278,
-      "2026-11-28": 480
+      "2026-11-28": 480,
+      "2026-11-29": 8
     }
   },
   {
@@ -207,12 +208,12 @@
     "url": "dns.alfa-system.pl",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "dns-autorytatywny-dns-tcp-53",
-    "status": "up",
-    "uptime": "86.12%",
-    "uptimeDay": "29.92%",
-    "uptimeWeek": "69.09%",
-    "uptimeMonth": "84.70%",
-    "uptimeYear": "86.12%",
+    "status": "down",
+    "uptime": "86.13%",
+    "uptimeDay": "29.62%",
+    "uptimeWeek": "69.22%",
+    "uptimeMonth": "84.69%",
+    "uptimeYear": "86.13%",
     "time": 135,
     "timeDay": 107,
     "timeWeek": 134,
@@ -237,7 +238,8 @@
       "2026-11-25": 309,
       "2026-11-26": 318,
       "2026-11-27": 323,
-      "2026-11-28": 1009
+      "2026-11-28": 1009,
+      "2026-11-29": 4
     }
   },
   {
@@ -246,14 +248,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "dns-autorytatywny-dns2-tcp-53",
     "status": "down",
-    "uptime": "76.22%",
+    "uptime": "76.10%",
     "uptimeDay": "20.81%",
-    "uptimeWeek": "45.73%",
-    "uptimeMonth": "73.77%",
-    "uptimeYear": "76.22%",
+    "uptimeWeek": "45.17%",
+    "uptimeMonth": "73.60%",
+    "uptimeYear": "76.10%",
     "time": 132,
     "timeDay": 106,
-    "timeWeek": 129,
+    "timeWeek": 128,
     "timeMonth": 132,
     "timeYear": 132,
     "dailyMinutesDown": {
@@ -276,7 +278,7 @@
       "2026-11-26": 909,
       "2026-11-27": 945,
       "2026-11-28": 1281,
-      "2026-11-29": 0
+      "2026-11-29": 75
     }
   }
 ]
