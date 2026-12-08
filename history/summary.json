@@ -5,20 +5,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/alfa-system.pl.ico",
     "slug": "alfa-system-pl-www",
     "status": "up",
-    "uptime": "99.75%",
+    "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.75%",
+    "uptimeYear": "100.00%",
     "time": 999,
     "timeDay": 972,
     "timeWeek": 934,
     "timeMonth": 925,
     "timeYear": 999,
-    "dailyMinutesDown": {
-      "2026-11-03": 59,
-      "2026-11-04": 94
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "bok.alfa-system.pl (BOK)",
@@ -26,20 +23,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/bok.alfa-system.pl.ico",
     "slug": "bok-alfa-system-pl-bok",
     "status": "up",
-    "uptime": "99.81%",
+    "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.81%",
+    "uptimeYear": "100.00%",
     "time": 963,
     "timeDay": 811,
     "timeWeek": 817,
     "timeMonth": 901,
     "timeYear": 963,
-    "dailyMinutesDown": {
-      "2026-11-03": 42,
-      "2026-11-04": 78
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "smtp.alfa-system.pl (poczta, 587)",
@@ -47,19 +41,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp-alfa-system-pl-poczta-587",
     "status": "up",
-    "uptime": "99.43%",
+    "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.43%",
+    "uptimeYear": "100.00%",
     "time": 135,
     "timeDay": 129,
     "timeWeek": 134,
     "timeMonth": 136,
     "timeYear": 135,
-    "dailyMinutesDown": {
-      "2026-11-01": 351
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Webmail (poczta)",
@@ -67,21 +59,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/poczta.alfa-system.pl.ico",
     "slug": "webmail-poczta",
     "status": "up",
-    "uptime": "99.40%",
+    "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.32%",
-    "uptimeYear": "99.40%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 630,
     "timeDay": 565,
     "timeWeek": 633,
     "timeMonth": 622,
     "timeYear": 630,
-    "dailyMinutesDown": {
-      "2026-11-03": 56,
-      "2026-11-04": 16,
-      "2026-11-19": 298
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "IP check (ip.alfa-system.pl)",
@@ -107,19 +95,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "imaps-993",
     "status": "up",
-    "uptime": "99.44%",
+    "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.44%",
+    "uptimeYear": "100.00%",
     "time": 135,
     "timeDay": 131,
     "timeWeek": 135,
     "timeMonth": 136,
     "timeYear": 135,
-    "dailyMinutesDown": {
-      "2026-11-01": 347
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "POP3S (995)",
@@ -127,19 +113,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "pop-3-s-995",
     "status": "up",
-    "uptime": "99.44%",
+    "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.44%",
+    "uptimeYear": "100.00%",
     "time": 135,
     "timeDay": 130,
     "timeWeek": 135,
     "timeMonth": 136,
     "timeYear": 135,
-    "dailyMinutesDown": {
-      "2026-11-01": 343
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "SMTPS (465)",
@@ -147,19 +131,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtps-465",
     "status": "up",
-    "uptime": "99.45%",
+    "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.45%",
+    "uptimeYear": "100.00%",
     "time": 135,
     "timeDay": 129,
     "timeWeek": 134,
     "timeMonth": 136,
     "timeYear": 135,
-    "dailyMinutesDown": {
-      "2026-11-01": 339
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "DNS autorytatywny dns (TCP 53)",
@@ -167,44 +149,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "dns-autorytatywny-dns-tcp-53",
     "status": "up",
-    "uptime": "80.37%",
-    "uptimeDay": "96.70%",
-    "uptimeWeek": "68.84%",
-    "uptimeMonth": "72.39%",
-    "uptimeYear": "80.37%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 135,
     "timeDay": 130,
     "timeWeek": 127,
     "timeMonth": 135,
     "timeYear": 135,
-    "dailyMinutesDown": {
-      "2026-11-10": 45,
-      "2026-11-11": 70,
-      "2026-11-12": 112,
-      "2026-11-13": 320,
-      "2026-11-14": 260,
-      "2026-11-15": 246,
-      "2026-11-16": 433,
-      "2026-11-17": 293,
-      "2026-11-18": 463,
-      "2026-11-19": 448,
-      "2026-11-20": 531,
-      "2026-11-21": 235,
-      "2026-11-22": 468,
-      "2026-11-23": 409,
-      "2026-11-24": 412,
-      "2026-11-25": 309,
-      "2026-11-26": 318,
-      "2026-11-27": 323,
-      "2026-11-28": 1009,
-      "2026-11-30": 1023,
-      "2026-11-29": 1229,
-      "2026-12-02": 1076,
-      "2026-12-01": 772,
-      "2026-12-05": 246,
-      "2026-12-04": 999,
-      "2026-12-08": 48
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "DNS autorytatywny dns2 (TCP 53)",
@@ -212,46 +167,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "dns-autorytatywny-dns2-tcp-53",
     "status": "up",
-    "uptime": "64.84%",
-    "uptimeDay": "1.36%",
-    "uptimeWeek": "31.12%",
-    "uptimeMonth": "50.54%",
-    "uptimeYear": "64.84%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 132,
     "timeDay": 131,
     "timeWeek": 133,
     "timeMonth": 132,
     "timeYear": 132,
-    "dailyMinutesDown": {
-      "2026-11-10": 49,
-      "2026-11-11": 240,
-      "2026-11-12": 423,
-      "2026-11-13": 727,
-      "2026-11-14": 392,
-      "2026-11-15": 393,
-      "2026-11-16": 500,
-      "2026-11-17": 594,
-      "2026-11-18": 603,
-      "2026-11-19": 735,
-      "2026-11-20": 846,
-      "2026-11-21": 390,
-      "2026-11-22": 571,
-      "2026-11-23": 523,
-      "2026-11-24": 687,
-      "2026-11-25": 685,
-      "2026-11-26": 909,
-      "2026-11-27": 945,
-      "2026-11-28": 1281,
-      "2026-12-03": 630,
-      "2026-12-02": 1440,
-      "2026-12-01": 1440,
-      "2026-11-30": 1440,
-      "2026-11-29": 1299,
-      "2026-12-05": 920,
-      "2026-12-04": 995,
-      "2026-12-06": 578,
-      "2026-12-08": 477,
-      "2026-12-07": 960
-    }
+    "dailyMinutesDown": {}
   }
 ]
